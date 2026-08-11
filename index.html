@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgriShield AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <div class="logo">🌱</div>
+
+            <div>
+                <h1>AgriShield AI</h1>
+                <p>AI-Powered Crop Disease Detection</p>
+            </div>
+        </div>
+
+        <div class="status">
+            <span></span> AI SYSTEM ONLINE
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+            <div class="badge">🤖 ARTIFICIAL INTELLIGENCE</div>
+
+            <h2>Smart Crop Disease Detection</h2>
+
+            <p>
+                Upload a crop image and let AgriShield AI
+                analyze it instantly.
+            </p>
+        </section>
+
+
+        <section class="card">
+
+            <h3>Crop Disease Detection</h3>
+
+            <p class="subtitle">
+                Upload a clear image of a crop leaf
+            </p>
+
+
+            <div class="upload-box" id="uploadBox">
+
+                <div class="upload-icon">
+                    📷
+                </div>
+
+                <h4>Upload Crop Image</h4>
+
+                <p>
+                    Select an image from your computer
+                </p>
+
+                <label for="imageInput" class="choose-btn">
+                    Choose Image
+                </label>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+            <div id="previewSection" class="preview-section">
+
+                <p>Selected Image</p>
+
+                <img id="preview" alt="Crop Preview">
+
+            </div>
+
+
+            <button id="detectBtn" class="detect-btn" disabled>
+                🔍 Detect Disease
+            </button>
+
+
+            <div id="loading" class="loading">
+
+                <div class="spinner"></div>
+
+                <strong>AI is analyzing the crop...</strong>
+
+                <p>Please wait</p>
+
+            </div>
+
+
+            <div id="result" class="result">
+
+                <div class="result-title">
+                    <span>✓</span>
+                    AI Detection Result
+                </div>
+
+                <div class="result-grid">
+
+                    <div class="result-item">
+                        <small>DISEASE</small>
+                        <strong id="disease">-</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <small>CONFIDENCE</small>
+                        <strong id="confidence">-</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <small>STATUS</small>
+                        <strong id="status">-</strong>
+                    </div>
+
+                </div>
+
+                <div class="confidence">
+                    <div>
+                        <span>AI Confidence</span>
+                        <b id="confidenceText">0%</b>
+                    </div>
+
+                    <div class="bar">
+                        <div id="confidenceBar"></div>
+                    </div>
+                </div>
+
+                <div class="recommendation">
+                    <b>💡 Recommendation</b>
+
+                    <p id="recommendation">
+                        -
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        © 2026 <b>AgriShield AI</b> — Intelligent Agriculture Technology
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
